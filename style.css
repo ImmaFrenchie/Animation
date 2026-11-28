@@ -1,0 +1,59 @@
+body,
+html {
+  height: 100%;
+  background: linear-gradient(#d2f3fe 5%, #fafbc1);
+  animation: dayNightCycle 30s ease infinite;
+}
+
+img {
+  width: 100%;
+  position: absolute;
+  bottom: 0px;
+}
+
+#crow {
+  width: 200px;
+  height: 150px;
+  position: absolute;
+  top: 20px;
+  left: -300px;
+  animation: movecrow 10s linear;
+}
+
+.cloud {
+  width: 250px;
+  height: 120px;
+  position: absolute;
+  display: block;
+  animation: movecloud 30s infinite;
+}
+
+#cloud1 {
+  top: 20px;
+  left: 25%;
+}
+
+#cloud2 {
+  top: 60px;
+  right: 25%;
+}
+@keyframes dayNightCycle {
+  0% {
+    background: linear-gradient(#f4f9fb 80%, #e3f1f2 20%);
+  }
+  45% {
+    background: linear-gradient(#f9f8f1 30%, #eafbac);
+  }
+  60% {
+    background: linear-gradient(white, #f3bb53);
+  }
+  80% {
+    background: linear-gradient(#d4d6f7 40%, #6f6fb8);
+  }
+  90% {
+    background: linear-gradient(#656ef1 40%, #303091);
+  }
+  100% {
+    background: linear-gradient(#2b38ee 40%, #141443);
+  }
+}
