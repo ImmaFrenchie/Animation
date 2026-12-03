@@ -2,7 +2,7 @@ body,
 html {
   height: 100%;
   background: linear-gradient(#d2f3fe 5%, #fafbc1);
-  animation: dayNightCycle 30s ease infinite;
+  animation: dayNightCycle 60s ease infinite;
 }
 
 img {
@@ -10,7 +10,11 @@ img {
   position: absolute;
   bottom: 0px;
 }
-
+.bg {
+  width: 100%;
+  position: absolute;
+  bottom: -500px;
+}
 #crow {
   width: 200px;
   height: 150px;
@@ -41,19 +45,108 @@ img {
   0% {
     background: linear-gradient(#f4f9fb 80%, #e3f1f2 20%);
   }
-  45% {
+  22.5% {
     background: linear-gradient(#f9f8f1 30%, #eafbac);
   }
-  60% {
+  30% {
     background: linear-gradient(white, #f3bb53);
   }
-  80% {
+  40% {
     background: linear-gradient(#d4d6f7 40%, #6f6fb8);
   }
-  90% {
+  45% {
     background: linear-gradient(#656ef1 40%, #303091);
   }
-  100% {
+  50% {
     background: linear-gradient(#2b38ee 40%, #141443);
+  }
+  55% {
+    background: linear-gradient(#656ef1 40%, #303091);
+  }
+  60% {
+    background: linear-gradient(#d4d6f7 40%, #6f6fb8);
+  }
+  70% {
+    background: linear-gradient(white, #f3bb53);
+  }
+  77.5% {
+    background: linear-gradient(#f9f8f1 30%, #eafbac);
+  }
+  100% {
+    background: linear-gradient(#f4f9fb 80%, #e3f1f2 20%);
+  }
+}
+#sun {
+  width: 150px;
+  height: 150px;
+  background-color: yellow;
+  border-radius: 50%;
+  box-shadow: 0px 0px 50px 20px yellow;
+  animation: sunrise 60s infinite;
+  z-index: 99;
+}
+
+@keyframes sunrise {
+  from {
+    transform: translateX(0px) translateY(150px);
+  }
+  22.5% {
+    transform: translateX(400px) translateY(0px);
+    box-shadow: 0px 0px 50px 20px #d48516;
+    background-color: #f8d80d;
+  }
+  30% {
+    transform: translateX(1000px) translateY(150px);
+    box-shadow: 0px 0px 50px 20px #cb5f06;
+    background-color: #de2302;
+    opacity: 0.7;
+  }
+  40% {
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateX(1200px) translateY(300px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(1200px) translateY(300px);
+    opacity: 0;
+  }
+}
+#moon {
+  width: 150px;
+  height: 150px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0px 0px 50px 20px white;
+  animation: moonrise 60s infinite;
+  z-index: 99;
+}
+
+@keyframes moonrise {
+  from {
+    transform: translateX(0px) translateY(150px);
+    opacity: 0;
+  }
+  49.9% {
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(0px) translateY(150px);
+    opacity: 1;
+  }
+  72.5% {
+    transform: translateX(400px) translateY(0px);
+  }
+  80% {
+    transform: translateX(1000px) translateY(150px);
+    opacity: 0.7;
+  }
+  90% {
+    opacity: 0.5;
+  }
+  to {
+    transform: translateX(1200px) translateY(300px);
+    opacity: 0;
   }
 }
