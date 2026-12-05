@@ -2,7 +2,7 @@ body,
 html {
   height: 100%;
   background: linear-gradient(#d2f3fe 5%, #fafbc1);
-  animation: dayNightCycle 60s ease infinite;
+  animation: dayNightCycle 30s ease infinite;
 }
 
 img {
@@ -21,7 +21,23 @@ img {
   position: absolute;
   top: 20px;
   left: -300px;
-  animation: movecrow 10s linear;
+  z-index: 100;
+  animation: movecrow 12s ease-in-out infinite;
+}
+
+@keyframes movecrow {
+  0% {
+    transform: translateX(0) scaleX(1);
+  }
+  45% {
+    transform: translateX(calc(100vw + 300px)) scaleX(1);
+  }
+  55% {
+    transform: translateX(calc(100vw + 300px)) scaleX(-1);
+  }
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
 }
 
 .cloud {
@@ -82,7 +98,7 @@ img {
   background-color: yellow;
   border-radius: 50%;
   box-shadow: 0px 0px 50px 20px yellow;
-  animation: sunrise 60s infinite;
+  animation: sunrise 30s infinite;
   z-index: 99;
 }
 
@@ -119,7 +135,7 @@ img {
   background-color: white;
   border-radius: 50%;
   box-shadow: 0px 0px 50px 20px white;
-  animation: moonrise 60s infinite;
+  animation: moonrise 3 0s infinite;
   z-index: 99;
 }
 
